@@ -1,0 +1,20 @@
+2026-06-08T07:55:05  INFO      ============================================================
+2026-06-08T07:55:05  INFO      Job started
+2026-06-08T07:55:05  INFO        input  : data.csv
+2026-06-08T07:55:05  INFO        config : config.yaml
+2026-06-08T07:55:05  INFO        output : metrics.json
+2026-06-08T07:55:05  INFO        log    : run.log
+2026-06-08T07:55:05  INFO      Config loaded — version=v1  seed=42  window=5
+2026-06-08T07:55:05  INFO      NumPy random seed set to 42
+2026-06-08T07:55:05  INFO      Dataset loaded — 10000 rows, 7 columns
+2026-06-08T07:55:05  DEBUG     Columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-06-08T07:55:05  INFO      --- Processing pipeline start ---
+2026-06-08T07:55:05  INFO      Computing rolling mean with window=5
+2026-06-08T07:55:05  INFO      Rolling mean computed — 9996 valid rows (first 4 rows excluded as burn-in)
+2026-06-08T07:55:05  INFO      Generating binary signal (1 if close > rolling_mean, else 0)
+2026-06-08T07:55:05  INFO      Signal generation complete — signal_rate=0.499100  (4989 ones / 9996 valid rows)
+2026-06-08T07:55:05  INFO      --- Processing pipeline end ---
+2026-06-08T07:55:05  INFO      Metrics summary — rows_processed=9996  signal_rate=0.499100  latency_ms=17
+2026-06-08T07:55:05  INFO      Metrics written to metrics.json
+2026-06-08T07:55:05  INFO      Job ended with status: success
+2026-06-08T07:55:05  INFO      ============================================================
